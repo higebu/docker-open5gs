@@ -1,6 +1,6 @@
 FROM ubuntu:jammy
 
-ARG UERANSIM_VERSION=v3.3.0
+ARG UERANSIM_VERSION=v3.4.0
 
 ENV DEBIAN_FRONTEND noninteractive
 
